@@ -1,0 +1,3 @@
+label,src_bytes,dst_bytes,duration,count,serror_rate,same_srv_rate
+0,233.0,380.0,0.0,4.0,0.0,1.0
+1,0.0,0.0,0.0,139.0,1.0,0.08

@@ -1,0 +1,63 @@
+{
+  "train_raw": 125973,
+  "test_raw": 22544,
+  "train_missing": 0,
+  "test_missing": 0,
+  "train_duplicates_raw": 0,
+  "test_duplicates_raw": 0,
+  "train_sha256": "1b86d2f957b33082081bba410fe129b475efebcc13c9014c3f447c8271aadf95",
+  "test_sha256": "fa46b0935342616aa83b7c2578db355b6a7aaabbc492248172c7a1e8b7ab8f84",
+  "train_class_raw": {
+    "0": 67343,
+    "1": 58630
+  },
+  "test_class_raw": {
+    "0": 9711,
+    "1": 12833
+  },
+  "cross_split_train_overlap": 658,
+  "cross_split_test_overlap": 664,
+  "conflicting_train_rows_removed": 6,
+  "duplicate_train_vectors_removed": 9,
+  "test_duplicate_vectors_same_label_retained": 3,
+  "constant_features_removed": [
+    "num_outbound_cmds"
+  ],
+  "clean_development": 125300,
+  "fit_rows": 100240,
+  "validation_rows": 25060,
+  "test_rows": 22544,
+  "raw_predictor_count": 41,
+  "usable_predictor_count": 40,
+  "fit_class": {
+    "0": 53784,
+    "1": 46456
+  },
+  "validation_class": {
+    "0": 13446,
+    "1": 11614
+  },
+  "test_class": {
+    "0": 9711,
+    "1": 12833
+  },
+  "test_only_attack_types": [
+    "apache2",
+    "httptunnel",
+    "mailbomb",
+    "mscan",
+    "named",
+    "processtable",
+    "ps",
+    "saint",
+    "sendmail",
+    "snmpgetattack",
+    "snmpguess",
+    "sqlattack",
+    "udpstorm",
+    "worm",
+    "xlock",
+    "xsnoop",
+    "xterm"
+  ]
+}

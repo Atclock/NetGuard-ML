@@ -1,0 +1,45 @@
+{
+  "winner": "Random Forest",
+  "selection": "highest development validation macro F1 at threshold 0.5",
+  "representation": "engineered",
+  "config": "alternate",
+  "params": {
+    "max_depth": 22,
+    "n_estimators": 100
+  },
+  "validation_macro_f1": 0.9987561682258281,
+  "threshold": 0.5,
+  "default_test": {
+    "accuracy": 0.7827803406671399,
+    "precision": 0.9688090737240076,
+    "recall": 0.6389776357827476,
+    "f1": 0.7700615110109406,
+    "macro_f1": 0.7821136860254148,
+    "fpr": 0.027185665739882608,
+    "fnr": 0.3610223642172524,
+    "roc_auc": 0.9689466676324731,
+    "average_precision": 0.9721848799133617,
+    "tn": 9447,
+    "fp": 264,
+    "fn": 4633,
+    "tp": 8200
+  },
+  "selected_threshold_test": {
+    "accuracy": 0.7827803406671399,
+    "precision": 0.9688090737240076,
+    "recall": 0.6389776357827476,
+    "f1": 0.7700615110109406,
+    "macro_f1": 0.7821136860254148,
+    "fpr": 0.027185665739882608,
+    "fnr": 0.3610223642172524,
+    "roc_auc": 0.9689466676324731,
+    "average_precision": 0.9721848799133617,
+    "tn": 9447,
+    "fp": 264,
+    "fn": 4633,
+    "tp": 8200
+  },
+  "python": "3.12.16",
+  "sklearn": "1.8.0",
+  "seed": 42
+}

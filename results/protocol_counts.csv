@@ -1,0 +1,4 @@
+protocol_type,Attack,Normal
+icmp,5252,1060
+tcp,39162,42834
+udp,2042,9890
