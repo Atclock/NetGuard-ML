@@ -9,6 +9,8 @@ c=nbf.v4.new_code_cell
 cells=[
 m("""# NetGuard ML: Network intrusion detection
 **Yousef Talat AbuZanoneh — 20231502036**  
+**Ahmad Hamdan — 20231502027**  
+**Yousef Mustafa — 20239502126**  
 CE477 Machine Learning Basics, German Jordanian University
 
 ## 1. Problem definition

@@ -1,7 +1,9 @@
 # NetGuard ML
 
 **CE477 — Machine Learning Basics, German Jordanian University**  
-Yousef Talat AbuZanoneh — 20231502036
+Yousef Talat AbuZanoneh — 20231502036  
+Ahmad Hamdan — 20231502027  
+Yousef Mustafa — 20239502126
 
 NetGuard ML is a reproducible **offline binary intrusion-detection benchmark**. It classifies NSL-KDD connection records as normal (0) or attack (1), compares three supervised classifiers, and examines the trade-off between missed attacks and false alerts. It does not monitor live traffic or claim production-level detection.
 
@@ -66,8 +68,8 @@ The dashboard supports 41-column named CSV files and original 43-column NSL-KDD 
 | Idea / problem definition | 10 | Notebook §1, report §1, slides 1–2 |
 | Dataset / source credibility | 10 | data/README.md, report §2, slide 3, data audit |
 | Preprocessing | 15 | Notebook §2, report §3, slide 4, code/tests |
-| EDA | 10 | Notebook §3, report §4, slide 5, five EDA figures |
-| Implementation | 15 | src/netguard.py, notebook §4, report §5, slide 6 |
+| EDA | 10 | Notebook §3, report §4, slides 5–6, five EDA figures |
+| Implementation | 15 | src/netguard.py, notebook §4, report §5, slide 7 |
 | Evaluation | 15 | results/, report §6, slides 8–10 |
 | Comparison / justification | 10 | Nine validation experiments, test table, report §5–6, slides 7–10 |
 | Final Word report | 8 | [NetGuard_ML_Report.docx](docs/NetGuard_ML_Report.docx) |
